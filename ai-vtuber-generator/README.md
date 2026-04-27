@@ -8,3 +8,8 @@ How to run locally:
 2. Start: `npm start`
 
 Deploy to Railway/Render/Heroku: see `github-commands.txt`.
+
+
+Quickstart endpoint (to avoid 404 on `/quickstart`):
+
+- `GET /quickstart` returns setup steps in JSON.

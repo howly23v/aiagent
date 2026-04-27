@@ -12,6 +12,20 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok' });
 });
 
+
+app.get('/quickstart', (req, res) => {
+  res.json({
+    service: 'AI VTuber Generator',
+    quickstart: [
+      '1) Install dependencies: npm install',
+      '2) Set GEMINI_API_KEY in your environment (optional for placeholder mode).',
+      '3) Start the app: npm start',
+      '4) Check health: GET /health',
+      '5) Generate content: POST /generate with JSON body { "prompt": "your prompt" }'
+    ]
+  });
+});
+
 const { callGeminiApi } = require('./gemini');
 
 app.post('/generate', async (req, res) => {
